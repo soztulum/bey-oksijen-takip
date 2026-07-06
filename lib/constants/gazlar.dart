@@ -1,0 +1,15 @@
+const List<String> gazListesi = [
+  "Oksijen",
+  "Karbondioksit",
+  "Azot",
+  "Asetilen",
+  "Hidrojen",
+  "Helyum",
+  "Argon",
+  "Karışım Gazları",
+  "Azot Protoksit",
+  "Gıda Gazları",
+  "Yüksek Saflıkta Oksijen",
+  "Yüksek Saflıkta Azot",
+  "Yüksek Saflıkta Argon",
+];
